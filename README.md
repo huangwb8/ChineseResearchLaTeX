@@ -38,6 +38,13 @@
 
 如果您确定使用本项目，必须先拥有足够的AI算力。 具体见我的博客文章： [AI入门系列 如何获得vibe coding相关的AI算力 - Bensz](https://blognas.hwb0307.com/ai/7008)。
 
+如果你是AI小白，可以使用[知序](https://router.benszresearch.com)，里面有我亲手调教好的工作流可以复用。和AI说：
+
+```
+请按 https://router.benszresearch.com/install.zh-CN.md 安装知序。
+```
+即可一键安装使用，到时ai自动帮你选合适的科研工作流和skill，写标书、写论文简直不要太爽！
+
 创作不易，如果这个项目对您有帮助，请转发、种草、 ⭐ Star、或者捐赠我们，感谢支持！
 
 ---
