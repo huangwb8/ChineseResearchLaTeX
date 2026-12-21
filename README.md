@@ -176,7 +176,7 @@ AI 负责格式对齐、参考文献管理、章节重构、中英双语内容�
 
 | 模板 | 状态 | 标准包 | Overleaf 包 |
 |------|------|--------|-------------|
-| [cv-01](projects/cv-01/) | 🟡 仅标准包 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/cv-01-v4.1.5.zip)（1.99 MB） | 暂未发布 |
+| [cv-01](projects/cv-01/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/cv-01-v4.1.5.zip)（1.99 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/cv-01-Overleaf-v4.1.5.zip)（38.6 MB） |
 <!-- TEMPLATE-LIST:END -->
 
 ---
