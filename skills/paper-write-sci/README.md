@@ -41,6 +41,10 @@
 - 自动按“整篇论文所有正文 tex”而不是“当前文件”检查缩写首次定义与全文统一
 - 写作时减少无结构功能的冒号解释句，让正文更接近正式 SCI 论文叙事
 - 优化 `Introduction` 时协调核心观点、核心痛点和核心问题，避免同一主张被反复重提
+- 对比较主张记录任务、指标、参照标准和允许结论范围，避免把单一技术读出写成总体改善
+- 对改写前后的情态、因果和证据强度做回归，区分外部评价、独立验证和探索性分析角色
+- 对 `Discussion` 增加思想任务、Results—Discussion 桥接、Limitations 和读者记忆点审查
+- 可选启用中文镜像结构检查、作者审核门和 humanization t0/t1 回归
 - 默认遵守 `.tex` 的“分段分点”策略：新段落用空行，同段内多个点优先逐行写，方便回源定位
 - 其余中间文件统一进入本轮运行目录 `<paper_dir>/.bensz-api/task-{yyyymmdd-hhmm}-{简短描述}/paper-write-sci/{yyyy-mm-dd-hh-mm}/`
 - 如果项目有可用构建链，会尝试重新渲染 PDF/Word
@@ -238,6 +242,11 @@ skill 不把“缩写首次定义是否完整且全文统一”理解为单个 t
 | `section_role_check.discussion.max_quantitative_anchor_per_paragraph` | `1` | `Discussion` 每段默认允许的核心定量锚点上限 |
 | `abbreviation_check.scope` | `full_manuscript_all_editable_tex` | 缩写检查默认按整篇论文所有正文 tex 联合执行 |
 | `abbreviation_check.require_global_rescan_before_finish` | `true` | 结束前必须做一次全文缩写复扫，不能只看当前文件 |
+| `comparison_claim_check.require_task_and_baseline` | `true` | 方向性比较必须记录任务与参照标准 |
+| `modality_check.require_human_review_on_drift` | `true` | 情态或因果漂移必须人工确认 |
+| `bilingual_mirror.enabled` | `false` | 是否检查中英文镜像的标题、顺序和段落边界 |
+| `author_review_gate.mode` | `none` | 可选 `chinese_before_english` 或 `plan_only` |
+| `humanization_handoff.enabled` | `false` | 是否执行科学修订稿 t0/t1 回归 |
 | `logic_check.parallel_vibe.threads` | `5` | 逻辑审查并行线程数 |
 | `logic_check.max_iterations` | `3` | 逻辑审查最大轮次 |
 

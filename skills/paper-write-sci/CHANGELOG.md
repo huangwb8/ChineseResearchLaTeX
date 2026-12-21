@@ -7,8 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- 新增比较主张、情态漂移、Discussion 概念任务、Results—Discussion 桥接、证据角色、Limitations、读者记忆点和可选中文镜像审查模板。
+- 新增 `check_claim_direction.py`、`check_modality_drift.py`、`check_mirror_alignment.py` 和 `build_discussion_audit.py`，用于确定性定位疑似科学口径问题。
+
 ### Changed
 
+- 压缩 `SKILL.md`、执行护栏和内置风格文档，保留触发、输入输出、科学安全护栏、失败恢复与公共约束；工作型 Markdown 总字符数减少 42.2%。
+- 强化 Results/Discussion 证据边界，要求记录任务、指标、参照标准、证据角色和不可直接推出的结论；新增可选作者审核门与 humanization t0/t1 回归。
+- `config.yaml` 版本从 `0.11.2` 升至 `0.11.3`，新增上述检查的集中配置。
 - 强化 SCI 写作节奏规则：`SKILL.md`、`references/writing-style-guide.md`、`references/execution-guards.md` 与内置风格文件同步要求少用无结构功能的冒号解释句，优先改成自然从句、分号或独立句
 - 强化 `Introduction` 去冗余规则：要求协调核心观点、核心痛点和核心问题的主展开位置，避免在背景、局限和贡献段反复重提同一主张
 - `README.md`、根级技能索引与项目 `CHANGELOG.md` 同步记录新写作护栏，`config.yaml` 版本从 `0.11.1` 升至 `0.11.2`

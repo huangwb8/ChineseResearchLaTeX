@@ -8,6 +8,14 @@
 
 ## [Unreleased]
 
+## [4.1.5] - 2026-12-21
+
+本次发布汇总 `v4.1.4` 之后的全部提交。`paper-write-sci` 升级至 0.11.3，新增比较主张、情态漂移、证据角色、Results—Discussion 桥接等科学写作护栏与确定性检查脚本；同步 README 使用说明与 Skill 清单，并记录主分支同步的 BAC 账本。
+
+### Changed
+
+- `paper-write-sci` 升级至 0.11.3，增加比较主张、情态漂移、证据角色、Results—Discussion 桥接、Discussion 思想任务、Limitations、读者记忆点及可选中文镜像/humanization 回归护栏，并压缩工作型 Markdown、同步 Skill 文档与确定性检查脚本。
+
 ## [4.1.4] - 2026-11-26
 
 本次发布汇总 `v4.1.3` 之后的全部提交。新增厦门大学博士后研究工作报告模板，将 `nsfc-justification-writer` 更新至 v1.10.2，同步 25 个项目的标准版与 Overleaf 版下载链接及 Skill 清单。

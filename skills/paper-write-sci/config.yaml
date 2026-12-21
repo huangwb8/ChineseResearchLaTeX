@@ -1,6 +1,6 @@
 skill_info:
   name: paper-write-sci
-  version: 0.11.2
+  version: 0.11.3
   category: academic-writing
   author: Bensz Conan
   description: SCI 期刊论文写作与修订助手
@@ -189,6 +189,149 @@ logic_check:
     threads: 5
     runners_per_thread: 1
     sdk: codex
+
+# 科学主张护栏。脚本只定位疑似变化，语义结论仍由 AI/作者确认。
+comparison_claim_check:
+  enabled: true
+  template: references/templates/comparison-claim-audit-template.md
+  output_dir: claim-check
+  report_pattern: report_{timestamp}.md
+  require_task_and_baseline: true
+  task_markers:
+    - task
+    - outcome
+    - readout
+    - endpoint
+  baseline_markers:
+    - compared with
+    - relative to
+    - against
+    - baseline
+    - control
+    - criterion
+    - reference standard
+    - reference cohort
+  directional_terms:
+    - improve
+    - improved
+    - improves
+    - better
+    - superior
+    - optimal
+    - worsen
+    - reduced
+    - increase
+    - increased
+    - increases
+    - decrease
+    - decreased
+    - decreases
+
+modality_check:
+  enabled: true
+  template: references/templates/modality-check-template.md
+  output_dir: modality-check
+  report_pattern: report_{timestamp}.md
+  require_human_review_on_drift: true
+  strengthening_pairs:
+    - ["associated with", "leads to"]
+    - ["associated with", "drives"]
+    - ["may reduce", "reduces"]
+    - ["suggests", "demonstrates"]
+    - ["exploratory", "confirmed"]
+  weakening_pairs:
+    - ["reduce", "can reduce"]
+    - ["reduces", "may reduce"]
+    - ["demonstrates", "suggests"]
+
+evidence_role_map:
+  enabled: true
+  template: references/templates/evidence-role-map-template.md
+  output_file: analysis/evidence-role-map.md
+  roles:
+    - derivation
+    - candidate_selection
+    - internal_evaluation
+    - external_evaluation
+    - independent_validation
+    - exploratory_mechanism
+    - clinical_interpretation
+
+result_discussion_bridge:
+  enabled: true
+  template: references/templates/result-discussion-bridge-template.md
+  output_file: analysis/result-discussion-bridge.md
+  require_boundary: true
+
+discussion_concept_check:
+  enabled: true
+  template: references/templates/paragraph-task-card-template.md
+  review_template: references/templates/discussion-role-check-template.md
+  require_thought_shift: true
+  require_generalizable_meaning: true
+  require_scope_boundary: true
+  allowed_tasks:
+    - thought_shift
+    - evidence_interpretation
+    - literature_positioning
+    - clinical_or_mechanistic_meaning
+    - limitation_boundary
+    - future_validation
+
+limitations_check:
+  enabled: true
+  template: references/templates/limitations-audit-template.md
+  require_valid_scope: true
+  require_repair_path: true
+  require_nonredundancy_check: true
+
+reader_takeaway_check:
+  enabled: true
+  template: references/templates/reader-takeaway-template.md
+  output_file: analysis/reader-takeaway.md
+  require_single_contribution_hierarchy: true
+
+results_structure_check:
+  enabled: true
+  allow_observation_first: true
+  preserve_negative_results: true
+  preserve_heterogeneity: true
+  preserve_non_monotonicity: true
+  preserve_task_dependence: true
+  warn_on_repeated_openers: true
+
+bilingual_mirror:
+  enabled: false
+  script: scripts/check_mirror_alignment.py
+  english_candidates:
+    - main.tex
+    - manuscript.txt
+  chinese_candidates:
+    - main-zh.txt
+    - manuscript-zh.txt
+  report_file: analysis/bilingual-mirror.md
+  compare_paragraph_boundaries: true
+  compare_heading_order: true
+
+author_review_gate:
+  mode: none
+  options:
+    - none
+    - chinese_before_english
+    - plan_only
+  review_file: analysis/author-review-gate.md
+
+humanization_handoff:
+  enabled: false
+  freeze_file: analysis/scientific-draft-t0.md
+  final_file: analysis/humanized-draft-t1.md
+  regression_report: analysis/humanization-regression.md
+  regression_checks:
+    - numbers
+    - terminology
+    - modality
+    - causality
+    - paragraph_boundaries
 
 entry_candidates:
   - main.tex

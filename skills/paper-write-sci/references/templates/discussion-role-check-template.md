@@ -13,6 +13,10 @@
 - 当前 `Discussion` 是否过度复述 `Results`：是 / 否
 - 当前 `Discussion` 是否完成了解释任务：是 / 否
 - 当前 `Discussion` 是否保留了合理数量的定量锚点：是 / 否
+- status: `pass` / `review` / `block`
+- severity: `low` / `medium` / `high`
+- human_review: `required` / `completed`
+- evidence: `path:line`、图表或 Results—Discussion bridge 行号
 
 ## 复述型句子列表
 
@@ -47,6 +51,18 @@
 | 位置 | 当前写法 | 建议改成的抽象层级 |
 |---|---|---|
 |  |  | 队列一致性 / 判别能力 / 临床分层价值 / 机制线索 / 局限说明 |
+
+## 思想任务
+
+| 段落 | 核心思想/思想转变 | 证据支撑 | 可泛化含义 | 适用边界 | 结论 |
+|---|---|---|---|---|---|
+|  |  |  |  |  | PASS / BLOCK |
+
+## Results—Discussion 边界
+
+- 是否填写 `result-discussion-bridge-template.md`：是 / 否
+- 是否明确不能直接推出的结论：是 / 否
+- 是否区分技术评价、临床解释和生物学机制：是 / 否
 
 ## 最终建议
 
