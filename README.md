@@ -115,7 +115,7 @@ AI 负责格式对齐、参考文献管理、章节重构、中英双语内容�
 
 | 模板 | 状态 | 标准包 | Overleaf 包 |
 |------|------|--------|-------------|
-| [青年 C](projects/NSFC_Young/) | 🟡 仅 Overleaf 包 | 暂未发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_Young-Overleaf-v4.1.5.zip)（7.85 MB） |
+| [青年 C](projects/NSFC_Young/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_Young-v4.1.5.zip)（2.24 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_Young-Overleaf-v4.1.5.zip)（7.85 MB） |
 | [面上](projects/NSFC_General/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_General-v4.1.5.zip)（0.96 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_General-Overleaf-v4.1.5.zip)（7.22 MB） |
 | [地区](projects/NSFC_Local/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_Local-v4.1.5.zip)（1.30 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_Local-Overleaf-v4.1.5.zip)（7.90 MB） |
 
@@ -143,7 +143,7 @@ AI 负责格式对齐、参考文献管理、章节重构、中英双语内容�
 
 | 模板 | 状态 | 标准包 | Overleaf 包 |
 |------|------|--------|-------------|
-| [paper-coverletter-01](projects/paper-coverletter-01/) | 🟡 仅标准包 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/paper-coverletter-01-v4.1.5.zip)（0.30 MB） | 暂未发布 |
+| [paper-coverletter-01](projects/paper-coverletter-01/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/paper-coverletter-01-v4.1.5.zip)（0.30 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/paper-coverletter-01-Overleaf-v4.1.5.zip)（0.01 MB） |
 | [paper-sci-01](projects/paper-sci-01/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/paper-sci-01-v4.1.5.zip)（0.38 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/paper-sci-01-Overleaf-v4.1.5.zip)（0.02 MB） |
 
 ### 学位论文 / 博士后模板
