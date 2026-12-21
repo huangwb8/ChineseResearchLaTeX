@@ -115,9 +115,9 @@ AI 负责格式对齐、参考文献管理、章节重构、中英双语内容�
 
 | 模板 | 状态 | 标准包 | Overleaf 包 |
 |------|------|--------|-------------|
-| [青年 C](projects/NSFC_Young/) | 🛠️ 等待发布 | 暂未发布 | 暂未发布 |
+| [青年 C](projects/NSFC_Young/) | 🟡 仅 Overleaf 包 | 暂未发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_Young-Overleaf-v4.1.5.zip)（7.85 MB） |
 | [面上](projects/NSFC_General/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_General-v4.1.5.zip)（0.96 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_General-Overleaf-v4.1.5.zip)（7.22 MB） |
-| [地区](projects/NSFC_Local/) | 🟡 仅标准包 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_Local-v4.1.5.zip)（1.30 MB） | 暂未发布 |
+| [地区](projects/NSFC_Local/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_Local-v4.1.5.zip)（1.30 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/NSFC_Local-Overleaf-v4.1.5.zip)（7.90 MB） |
 
 ### 广东省自然科学基金模板
 
