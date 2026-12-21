@@ -126,7 +126,7 @@ AI 负责格式对齐、参考文献管理、章节重构、中英双语内容�
 | 模板 | 状态 | 标准包 | Overleaf 包 |
 |------|------|--------|-------------|
 | [广东省面上](projects/GDNSF_General/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/GDNSF_General-v4.1.5.zip)（0.14 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/GDNSF_General-Overleaf-v4.1.5.zip)（30.1 MB） |
-| [区域联合青年](projects/GDNSF_Regional_Young/) | 🟡 仅标准包 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/GDNSF_Regional_Young-v4.1.5.zip)（0.17 MB） | 暂未发布 |
+| [区域联合青年](projects/GDNSF_Regional_Young/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/GDNSF_Regional_Young-v4.1.5.zip)（0.17 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/GDNSF_Regional_Young-Overleaf-v4.1.5.zip)（30.1 MB） |
 
 ### 广西壮族自治区自然科学基金模板
 
@@ -134,7 +134,7 @@ AI 负责格式对齐、参考文献管理、章节重构、中英双语内容�
 
 | 模板 | 状态 | 标准包 | Overleaf 包 |
 |------|------|--------|-------------|
-| [广西面上](projects/GXNSF_General/) | 🟡 仅标准包 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/GXNSF_General-v4.1.5.zip)（0.51 MB） | 暂未发布 |
+| [广西面上](projects/GXNSF_General/) | ✅ 已发布 | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/GXNSF_General-v4.1.5.zip)（0.51 MB） | [下载](https://github.com/huangwb8/ChineseResearchLaTeX/releases/download/v4.1.5/GXNSF_General-Overleaf-v4.1.5.zip)（32.0 MB） |
 
 ### SCI 论文模板
 
