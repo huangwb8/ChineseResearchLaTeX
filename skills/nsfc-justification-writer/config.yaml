@@ -1,6 +1,6 @@
 skill_info:
   name: nsfc-justification-writer
-  version: 1.10.3
+  version: 1.10.5
   description: "面向各学科，撰写、重构、审查和润色 NSFC 及其他科研基金申请书的立项依据。"
   category: writing
   author: "Bensz Conan"

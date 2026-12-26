@@ -32,12 +32,13 @@ Provide the project root and the rationale text or materials that identify it. T
 
 Combine these approaches as needed. There is no discipline switch. The `style.mode` setting only affects emphasis. Basic research needs no promise of an application, and exploratory research can leave the result open.
 
-Use the [medical writing guide](references/medicine.md) only when the user requests a medical perspective or the proposal makes medical claims. For example, a sampling error study using hospital images can focus on bounds and sampling conditions. A further claim of improved lesion detection needs its own detection evidence.
+Use the [medical writing guide](references/medicine.md) only when the user requests a medical perspective or the proposal makes medical claims. A pulmonary fibrosis example shows how to synthesize studies and use preliminary findings to motivate a hypothesis. Examples from stroke rehabilitation and population surveys show how to frame clinical and population research questions. A methods study that uses medical data solely to illustrate a method’s properties follows the general guidance.
 
 ## Revision scope and deliverables
 
 - Draft from the supplied evidence, explain major structural changes, and preserve sound organization and the author’s voice when polishing. Review requests produce prioritized findings and recommendations without creating or editing the text.
-- Recognize prior contributions and distinguish unresolved questions from untested cases and impossibility under stated conditions. Two paragraphs on motivation and the gap are a starting point. Let the argument determine length and paragraph count. Word counts are informational.
+- The significance section usually takes two paragraphs to explain what remains unknown and why it matters. Develop the specific questions and the project's approach after reviewing the evidence. If the funding guidelines ask for an aim in the opening section, state it briefly there.
+- Recognize prior contributions and distinguish unresolved questions from untested cases and impossibility under stated conditions. Let the argument determine length and paragraph count. Word counts are informational.
 - Preserve formulas, values, labels, citations, and consequential conditions. Changes to assumptions, scope, causality, or core hypotheses require evidence and authorization. Keep unresolved passages intact while editing the rest. Report citation key availability, metadata verification, and support for the specific claim separately.
 - The response covers structure, academic expression, scientific ambiguity and evidence gaps, and author decisions. Writing tasks include a full proposed text. A successful write also includes the diff, backup, and rollback details.
 
