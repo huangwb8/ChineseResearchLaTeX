@@ -1,13 +1,14 @@
 skill_info:
   name: nsfc-justification-writer
-  version: 1.10.2
-  description: "撰写、重构、审查和润色 NSFC/科研基金申请书立项依据，保留可核验事实与 LaTeX 结构并通过安全写入链落盘。"
+  version: 1.10.3
+  description: "面向各学科，撰写、重构、审查和润色 NSFC 及其他科研基金申请书的立项依据。"
   category: writing
   author: "Bensz Conan"
 
-# 只影响措辞和证据重心，不作为结构通过条件。
+# mixed 按项目材料选择行文侧重，不要求同时具备理论和工程内容。
+# 可显式选 theoretical 或 engineering，均不限定学科或证据类型。
 style:
-  mode: theoretical
+  mode: mixed
 
 # 以下标题、段数与比例仅在需要排布参考时使用，包括字段名带 max_* 的建议。
 # 正文详略随论证所需的证据、推理和限定调整。用户明确的篇幅要求优先。
